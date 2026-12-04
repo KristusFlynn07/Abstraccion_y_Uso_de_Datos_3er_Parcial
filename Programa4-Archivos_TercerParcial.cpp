@@ -52,7 +52,7 @@ private:
     struct Arista {
         int origen;
         int destino;
-        int costo; // distancia / costo economico
+        int costo;
     };
 
     int numNodos;
